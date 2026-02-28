@@ -1,0 +1,27 @@
+body{
+    background-color: aqua;
+}
+.mm{
+    border: 0px;
+    background-color: yellow;
+}
+.bb{
+    border: 0px;
+    background-color:  bisque;
+}
+
+.vv{
+    border: 0px;
+   background-color: bisque;
+}
+.cc{
+     border: 0px;
+    background-color: bisque;
+}
+
+/*  */
+.nn{
+ border: 0px;
+    background-color: bisque;
+    border-color:black ;
+}
